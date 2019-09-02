@@ -9,5 +9,5 @@ This software is event based using a callback pattern. It can be implemented in 
 
 # Links
 
-[Reference Guide](https://github.com/snipsco/snips-commands-documentation/blob/master/snips-commands-reference-guide.pdf)
+[Snips Commands 1.0 Reference Guide](https://github.com/snipsco/snips-commands-documentation/blob/master/snips-commands-reference-guide.pdf)
 
